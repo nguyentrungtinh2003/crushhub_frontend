@@ -35,6 +35,7 @@ const Home = () => {
         <button
           ref={noBtnRef}
           onMouseEnter={moveNoButton}
+          onClick={moveNoButton}
           style={{
             position: "absolute",
             top: `${noPos.top}px`,
